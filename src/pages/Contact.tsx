@@ -10,10 +10,10 @@ import { Textarea } from "@/components/ui/textarea";
 import { toast } from "sonner";
 
 const channels = [
-  { icon: Twitter, name: "X / Twitter", handle: "@vbfcrb", href: "https://x.com/vbfcrb", desc: "Official announcements, product updates, and launch communication." },
-  { icon: Send, name: "Telegram", handle: "Coming soon", href: "#", desc: "Future hub for real-time holder and community discussion." },
-  { icon: MessageCircle, name: "Discord", handle: "Coming soon", href: "#", desc: "Potential home for builders, contributors, and ecosystem conversations." },
-  { icon: Mail, name: "Email", handle: "hello@viancoin.io", href: "mailto:hello@viancoin.io", desc: "For partnerships, business outreach, and strategic contact." },
+  { icon: Twitter, name: "X / Twitter", handle: "@vbfcrb", href: "https://x.com/vbfcrb", desc: "Corporate announcements, strategic updates, and global expansion news." },
+  { icon: Send, name: "Telegram", handle: "Coming soon", href: "#", desc: "Future channel for investor and partner communication." },
+  { icon: MessageCircle, name: "Discord", handle: "Coming soon", href: "#", desc: "Potential workspace for teams, collaborators, and community programs." },
+  { icon: Mail, name: "Email", handle: "hello@viancoin.io", href: "mailto:hello@viancoin.io", desc: "For partnerships, institutional engagement, and enterprise opportunities." },
 ];
 
 const Contact = () => {
@@ -25,7 +25,7 @@ const Contact = () => {
     setTimeout(() => {
       setSubmitting(false);
       (event.target as HTMLFormElement).reset();
-      toast.success("Message sent - we will follow up shortly.");
+      toast.success("Message sent - our team will get back to you shortly.");
     }, 800);
   };
 
@@ -35,8 +35,8 @@ const Contact = () => {
         <Reveal>
           <SectionHeading
             eyebrow="Contact"
-            title="Community access with a cleaner crypto presentation"
-            subtitle="The contact page now works more like a communications hub, making room for social channels, partnership outreach, and broader ecosystem coordination."
+            title="Connect with VIAN for global and diversified opportunities"
+            subtitle="From construction and real estate to broader strategic collaborations, this contact hub is structured for partners, investors, and enterprise stakeholders."
           />
         </Reveal>
 
@@ -64,9 +64,9 @@ const Contact = () => {
           <Reveal>
             <div className="glass rounded-[1.75rem] p-7">
               <Globe className="h-7 w-7 text-primary" />
-              <h3 className="mt-4 font-display text-3xl font-semibold">Build with the VIAN network</h3>
+              <h3 className="mt-4 font-display text-3xl font-semibold">Build with VIAN GROUP</h3>
               <p className="mt-3 text-muted-foreground">
-                Whether you are a partner, investor, contributor, or community supporter, this page is structured to feel more like a serious project touchpoint than a generic contact form.
+                Whether you represent an investment firm, a real estate institution, a construction partner, or a strategic venture, our team is ready to explore scalable collaboration.
               </p>
               <div className="mt-6 space-y-3 text-sm text-muted-foreground">
                 <p><span className="font-semibold text-foreground">Partnerships:</span> partners@viancoin.io</p>
@@ -77,7 +77,7 @@ const Contact = () => {
           </Reveal>
 
           <Reveal delay={120}>
-            <form onSubmit={onSubmit} className="panel rounded-[1.75rem] p-7 space-y-5">
+            <form onSubmit={onSubmit} className="panel rounded-[1.75rem] space-y-5 p-6 sm:p-7">
               <div className="grid gap-4 sm:grid-cols-2">
                 <div className="space-y-2">
                   <Label htmlFor="name">Name</Label>
@@ -90,11 +90,11 @@ const Contact = () => {
               </div>
               <div className="space-y-2">
                 <Label htmlFor="subject">Subject</Label>
-                <Input id="subject" required placeholder="How can we help?" />
+                <Input id="subject" required placeholder="How can we support your goals?" />
               </div>
               <div className="space-y-2">
                 <Label htmlFor="message">Message</Label>
-                <Textarea id="message" required rows={5} placeholder="Tell us a bit more..." />
+                <Textarea id="message" required rows={5} placeholder="Tell us about your project, market, or partnership objective..." />
               </div>
               <Button type="submit" disabled={submitting} className="w-full rounded-full bg-gradient-gold font-semibold text-primary-foreground shadow-gold">
                 {submitting ? "Sending..." : "Send message"}

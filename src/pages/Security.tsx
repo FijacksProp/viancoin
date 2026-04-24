@@ -10,40 +10,36 @@ import {
 } from "@/components/ui/accordion";
 
 const pillars = [
-  { icon: FileCheck2, title: "Smart contract audit", status: "Planned", desc: "The design now leaves clear space for an eventual third-party audit and published verification assets." },
-  { icon: Users, title: "Multi-sig treasury", status: "Active", desc: "Treasury and admin actions are framed as governance trust signals, not fine print." },
-  { icon: Lock, title: "Liquidity lock", status: "Launch step", desc: "Liquidity protection remains one of the most important cues for user confidence at deployment." },
+  { icon: FileCheck2, title: "Independent reviews", status: "Planned", desc: "The governance structure leaves room for third-party quality and compliance assessments." },
+  { icon: Users, title: "Leadership controls", status: "Active", desc: "Multi-party decision controls and accountable approvals are treated as visible trust signals." },
+  { icon: Lock, title: "Risk safeguards", status: "Ongoing", desc: "Project, financial, and operational safeguards are embedded into enterprise execution." },
 ];
 
 const protections = [
-  "Ownership and permission flows should be communicated in plain, verifiable language.",
-  "Anti-whale limits help reduce concentration risk during early market behavior.",
-  "Anti-bot launch protection supports a fairer trading environment from day one.",
-  "Treasury visibility and public reporting increase operational trust.",
-  "Verified contracts and proof links should be surfaced directly on this page after launch.",
-  "No hidden mint or exploit-prone behaviors should exist in the token contract.",
+  "Governance and approval flows are communicated in clear, verifiable language.",
+  "Concentration risk is managed through diversified portfolio allocation.",
+  "Operational controls are applied across project planning, execution, and reporting.",
+  "Treasury visibility and public updates strengthen stakeholder confidence.",
+  "Verified documentation should be published for major milestones and claims.",
+  "No hidden control structures should exist in critical governance workflows.",
 ];
 
 const faqs = [
   {
-    q: "Is the VIAN smart contract audited?",
-    a: "The planned pattern is to publish any completed audit directly on this page and reference it across official community channels.",
+    q: "How is governance handled at VIAN GROUP?",
+    a: "Key strategic actions are expected to follow transparent approval processes with clear accountability.",
   },
   {
-    q: "How should ownership be handled?",
-    a: "Ownership should be renounced or transferred to a transparent multi-sig structure once launch configuration is complete.",
+    q: "Will third-party reviews be published?",
+    a: "The recommended model is to publish material compliance and quality reviews directly on official channels.",
   },
   {
-    q: "How is liquidity protected?",
-    a: "The preferred trust pattern is to lock launch liquidity and publish proof links so users can verify it independently.",
+    q: "How is risk managed across sectors?",
+    a: "Diversified operations, staged investment planning, and governance controls are used to reduce concentration and execution risk.",
   },
   {
-    q: "What protects the market from concentration risk?",
-    a: "Anti-whale and anti-bot controls are intended to reduce manipulation risk during the earliest trading windows.",
-  },
-  {
-    q: "Why does this page matter so much?",
-    a: "Crypto users look for security proof immediately. A strong security page helps convert skepticism into confidence if the claims are backed by live data.",
+    q: "Why is this page important?",
+    a: "Stakeholders evaluate governance credibility quickly. Transparent controls and verifiable reporting support long-term trust.",
   },
 ];
 
@@ -53,9 +49,9 @@ const Security = () => {
       <section className="container py-16 md:py-24">
         <Reveal>
           <SectionHeading
-            eyebrow="Security"
-            title="Trust cues made more visible and more useful"
-            subtitle="The security page is now framed as a proof layer for the project. It aims to show what will be verifiable at launch and why those signals matter to holders."
+            eyebrow="Governance"
+            title="Trust and governance made visible across the enterprise"
+            subtitle="This page is designed as a proof layer for how VIAN manages quality, risk, and decision accountability while scaling globally."
           />
         </Reveal>
 
@@ -82,7 +78,7 @@ const Security = () => {
           <Reveal>
             <div className="glass rounded-[1.75rem] p-7">
               <ShieldCheck className="h-7 w-7 text-primary" />
-              <h3 className="mt-4 font-display text-3xl font-semibold">Investor protections</h3>
+              <h3 className="mt-4 font-display text-3xl font-semibold">Stakeholder protections</h3>
               <ul className="mt-5 space-y-3">
                 {protections.map((item) => (
                   <li key={item} className="flex gap-3 text-sm leading-relaxed text-muted-foreground">
@@ -98,14 +94,14 @@ const Security = () => {
               <AlertTriangle className="h-7 w-7 text-amber-400" />
               <h3 className="mt-4 font-display text-3xl font-semibold">Risk disclosure</h3>
               <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-                Crypto assets are volatile and speculative. Clear UI can improve confidence, but only verifiable launch data, transparent communication, and public proof links can truly support trust.
+                Growth initiatives carry market, operational, and execution risks. Strong branding helps, but verifiable governance and transparent reporting are what sustain confidence.
               </p>
             </div>
           </Reveal>
         </div>
 
         <div className="mt-20">
-          <SectionHeading eyebrow="FAQ" title="Security questions answered more directly" />
+          <SectionHeading eyebrow="FAQ" title="Governance questions answered directly" />
           <div className="glass mx-auto mt-10 max-w-3xl rounded-[1.75rem] p-2">
             <Accordion type="single" collapsible className="w-full">
               {faqs.map((faq, index) => (

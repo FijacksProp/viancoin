@@ -277,6 +277,32 @@
     background: linear-gradient(180deg, transparent, hsl(var(--primary) / 0.08), transparent);
     animation: scanline 7s linear infinite;
   }
+
+  .mobile-scroll-row {
+    display: grid;
+    gap: 0.9rem;
+  }
+
+  @media (max-width: 767px) {
+    .mobile-scroll-row {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: minmax(78%, 1fr);
+      overflow-x: auto;
+      padding-bottom: 0.25rem;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+    }
+
+    .mobile-scroll-row::-webkit-scrollbar {
+      display: none;
+    }
+
+    .mobile-scroll-item {
+      scroll-snap-align: start;
+      min-width: 0;
+    }
+  }
 }
 
 @layer components {

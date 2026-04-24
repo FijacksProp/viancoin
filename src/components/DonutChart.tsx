@@ -40,10 +40,10 @@ export const DonutChart = ({ data, size = 260 }: Props) => {
           return el;
         })}
       </svg>
-      <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
-        <span className="text-xs uppercase tracking-widest text-muted-foreground">Total Supply</span>
-        <span className="font-display text-2xl font-bold text-gradient-gold mt-1">1,000,000,000</span>
-        <span className="text-xs text-muted-foreground mt-1">$VIAN</span>
+      <div className="absolute inset-0 flex flex-col items-center justify-center px-2 text-center">
+        <span className="text-xs uppercase tracking-widest text-muted-foreground">Business mix</span>
+        <span className="mt-1 font-display text-2xl font-bold text-gradient-gold">Diversified</span>
+        <span className="mt-1 text-xs text-muted-foreground">VIAN GROUP</span>
       </div>
     </div>
   );

@@ -1,44 +1,44 @@
-import { Coins, Droplets, Layers, Repeat, Rocket, Shield, Smartphone, Zap } from "lucide-react";
+import { Building2, Cog, Globe2, Landmark, Rocket, Shield, Smartphone, Zap } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal } from "@/components/Reveal";
 
 const products = [
   {
-    icon: Coins,
-    status: "In development",
-    title: "VIAN staking platform",
-    desc: "A staking surface for passive rewards that reinforces long-term holding and ecosystem participation.",
-    features: ["Flexible and locked tiers", "Reward visibility", "On-chain clarity"],
+    icon: Building2,
+    status: "Core business",
+    title: "Construction delivery",
+    desc: "End-to-end project execution across residential, commercial, and large-scale infrastructure environments.",
+    features: ["Engineering precision", "Project management", "Quality assurance"],
   },
   {
-    icon: Rocket,
-    status: "Planned",
-    title: "VIAN launchpad",
-    desc: "A future launchpad model designed to make VIAN more than a token by connecting it to curated project access.",
-    features: ["Holder allocations", "Project filtering", "Structured vesting"],
+    icon: Landmark,
+    status: "Core business",
+    title: "Real estate development",
+    desc: "Strategic property development model focused on durable value and institutional-grade project standards.",
+    features: ["Residential assets", "Commercial assets", "Mixed-use planning"],
   },
   {
-    icon: Layers,
+    icon: Globe2,
     status: "Active focus",
-    title: "Ecosystem expansion",
-    desc: "Ongoing development toward integrations, community growth, and product infrastructure across the VIAN brand.",
-    features: ["Partnership readiness", "Product iteration", "Broader token utility"],
+    title: "Global expansion",
+    desc: "Expansion strategy built around international partnerships, regional operating hubs, and cross-market growth.",
+    features: ["Market entry strategy", "Partner network", "Cross-border delivery"],
   },
   {
     icon: Smartphone,
     status: "Future release",
-    title: "Mobile app",
-    desc: "A wallet and ecosystem companion intended to make participation more accessible for mainstream users.",
-    features: ["Non-custodial wallet", "One-tap staking", "Bridge access"],
+    title: "Digital services",
+    desc: "Technology-enabled operations and customer touchpoints designed to modernize enterprise execution.",
+    features: ["Client portals", "Progress tracking", "Data insights"],
   },
 ];
 
 const mechanics = [
-  { icon: Droplets, title: "Auto liquidity", desc: "A liquidity support layer designed to improve market depth and trading resilience over time." },
-  { icon: Repeat, title: "Buyback and burn", desc: "A mechanism for adding price-defense logic and long-term supply pressure." },
-  { icon: Shield, title: "Anti-whale", desc: "Structured limits that help prevent outsized control by a single wallet during early stages." },
-  { icon: Zap, title: "Anti-bot shield", desc: "Launch protections aimed at reducing sniper behavior and improving fairness at entry." },
+  { icon: Rocket, title: "Execution velocity", desc: "A delivery model designed to move projects from planning to completion with clear milestones." },
+  { icon: Cog, title: "Operational systems", desc: "Repeatable frameworks that improve efficiency, cost control, and quality consistency." },
+  { icon: Shield, title: "Risk governance", desc: "Governance and compliance practices that support enterprise reliability across sectors." },
+  { icon: Zap, title: "Innovation layer", desc: "Selective adoption of modern workflows and technologies to sustain long-term competitiveness." },
 ];
 
 const Ecosystem = () => {
@@ -47,9 +47,9 @@ const Ecosystem = () => {
       <section className="container py-16 md:py-24">
         <Reveal>
           <SectionHeading
-            eyebrow="Ecosystem"
-            title="Utility paths that make VIAN feel larger than a token launch"
-            subtitle="This page now frames VIAN as an ecosystem in motion, with product tracks and protocol mechanics that support a more believable long-term narrative."
+            eyebrow="Sectors"
+            title="A business ecosystem built around diversification and global scale"
+            subtitle="VIAN combines construction and real estate with expansion-ready capabilities that support long-term enterprise resilience."
           />
         </Reveal>
 
@@ -80,7 +80,7 @@ const Ecosystem = () => {
         </div>
 
         <div className="mt-24">
-          <SectionHeading eyebrow="Core mechanics" title="Operational layers behind the VIAN economy" />
+          <SectionHeading eyebrow="Execution model" title="Operational layers behind VIAN's diversified growth" />
           <div className="mt-12 grid gap-5 sm:grid-cols-2">
             {mechanics.map((mechanic, index) => (
               <Reveal key={mechanic.title} delay={index * 80}>

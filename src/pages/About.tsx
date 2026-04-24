@@ -1,13 +1,13 @@
-import { Eye, Layers, Shield, Sparkles, Target, TrendingUp } from "lucide-react";
+import { Eye, Globe2, Shield, Sparkles, Target, TrendingUp } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal } from "@/components/Reveal";
 
 const pillars = [
-  { icon: Shield, title: "Stability", desc: "VIAN is framed around controls that support market depth, treasury discipline, and holder confidence." },
-  { icon: Eye, title: "Transparency", desc: "The interface now foregrounds trust cues, token structure, and security logic in a clearer way." },
-  { icon: TrendingUp, title: "Sustainability", desc: "Growth is presented as a long-horizon ecosystem plan rather than short-lived launch excitement." },
-  { icon: Sparkles, title: "Utility", desc: "Staking, launchpad, and ecosystem modules remain central to the long-term VIAN narrative." },
+  { icon: Shield, title: "Execution Quality", desc: "Projects are delivered with operational discipline, safety standards, and long-horizon value focus." },
+  { icon: Eye, title: "Transparency", desc: "Planning, milestones, and governance communication are treated as visible trust signals." },
+  { icon: TrendingUp, title: "Scalable Growth", desc: "The company expands through balanced sector strategy rather than single-line dependency." },
+  { icon: Sparkles, title: "Diversification", desc: "Construction and real estate remain core while new verticals drive resilience and future upside." },
 ];
 
 const About = () => {
@@ -16,9 +16,9 @@ const About = () => {
       <section className="container py-16 md:py-24">
         <Reveal>
           <SectionHeading
-            eyebrow="About VIAN"
-            title="A stronger identity for a crypto project with ambition"
-            subtitle="The About page now speaks more like a protocol thesis: focused on mission clarity, operational trust, and the kind of ecosystem VIAN intends to build."
+            eyebrow="About VIAN GROUP"
+            title="A global diversified company built from strong core sectors"
+            subtitle="VIAN is positioned beyond a single industry identity. We combine construction and real estate leadership with broader multi-sector expansion to build durable long-term enterprise value."
           />
         </Reveal>
 
@@ -30,7 +30,7 @@ const About = () => {
                 <h3 className="font-display text-3xl font-semibold">Vision</h3>
               </div>
               <p className="mt-4 leading-relaxed text-muted-foreground">
-                VIAN aims to become a recognizable DeFi brand on BNB Chain by pairing better project presentation with structured token mechanics, stronger trust cues, and a roadmap that expands utility over time.
+                To become a globally respected enterprise known for top-tier delivery in construction and real estate, while continuously expanding into complementary sectors that strengthen impact and stability.
               </p>
             </div>
           </Reveal>
@@ -42,10 +42,10 @@ const About = () => {
               </div>
               <ul className="mt-5 space-y-3 text-muted-foreground">
                 {[
-                  "Build a token experience that communicates credibility from the first interaction.",
-                  "Create a clearer connection between VIAN's brand, tokenomics, and future utility.",
-                  "Support a community-led ecosystem with better trust signaling and execution visibility.",
-                  "Scale from token launch into staking, launchpad, and broader DeFi participation.",
+                  "Deliver premium projects and assets with measurable execution quality.",
+                  "Build diversified revenue and capability across interconnected industries.",
+                  "Create trusted partnerships with governments, institutions, and private sector leaders.",
+                  "Scale globally while maintaining local excellence and governance discipline.",
                 ].map((item) => (
                   <li key={item} className="flex gap-3">
                     <span className="mt-[7px] h-1.5 w-1.5 rounded-full bg-primary" />
@@ -58,7 +58,7 @@ const About = () => {
         </div>
 
         <div className="mt-20">
-          <SectionHeading eyebrow="Core pillars" title="Why the VIAN story now reads more clearly" />
+          <SectionHeading eyebrow="Core pillars" title="Why the VIAN model is built for global relevance" />
           <div className="mt-12 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
             {pillars.map((pillar, index) => (
               <Reveal key={pillar.title} delay={index * 80}>
@@ -76,9 +76,9 @@ const About = () => {
 
         <div className="mt-20 grid gap-5 lg:grid-cols-3">
           {[
-            { title: "BNB Chain native", desc: "Positioned around a low-fee, high-throughput environment familiar to token communities.", icon: Layers },
-            { title: "Execution-focused roadmap", desc: "Presented with clearer staging so users can understand what is done, active, and still ahead.", icon: TrendingUp },
-            { title: "Security-aware brand", desc: "Security, contract status, and treasury logic are now treated as visible product layers.", icon: Shield },
+            { title: "Construction & Infrastructure", desc: "Engineering-led project delivery for commercial, residential, and civil infrastructure environments.", icon: Sparkles },
+            { title: "Real Estate Development", desc: "High-value property and mixed-use projects designed for long-term institutional quality.", icon: TrendingUp },
+            { title: "Global Market Expansion", desc: "Cross-market growth strategy through partnerships, operational platforms, and diversified sectors.", icon: Globe2 },
           ].map((item, index) => (
             <Reveal key={item.title} delay={index * 90}>
               <div className="panel rounded-[1.75rem] p-6 hover-lift">

@@ -8,52 +8,52 @@ const phases = [
     icon: Flag,
     phase: "Phase 1",
     code: "01",
-    title: "Foundation",
+    title: "Core Strength",
     status: "Completed",
     items: [
-      "Smart contract development and internal testing",
-      "Branding, identity, and whitepaper publication",
-      "Early community building on X and Telegram",
-      "Website launch and initial trust messaging",
+      "Construction and real estate operating foundation",
+      "Initial flagship project portfolio",
+      "Governance and delivery standards",
+      "Regional partner onboarding",
     ],
   },
   {
     icon: Rocket,
     phase: "Phase 2",
     code: "02",
-    title: "Launch",
+    title: "Scale Up",
     status: "In progress",
     items: [
-      "Public DEX listing preparation",
-      "Smart contract security audit",
-      "AMA sessions and coordinated marketing rollout",
-      "Influencer and community partnerships",
+      "Cross-market construction pipeline",
+      "Real estate portfolio expansion",
+      "Operational technology rollout",
+      "Institutional partnership growth",
     ],
   },
   {
     icon: Globe2,
     phase: "Phase 3",
     code: "03",
-    title: "Expansion",
+    title: "Diversify",
     status: "Queued",
     items: [
-      "Staking platform release",
-      "CEX listing outreach",
-      "Strategic ecosystem partnerships",
-      "Global community scaling programs",
+      "Entry into adjacent service sectors",
+      "Strategic capital partnerships",
+      "International delivery hubs",
+      "Enterprise process automation",
     ],
   },
   {
     icon: Network,
     phase: "Phase 4",
     code: "04",
-    title: "Ecosystem",
+    title: "Global Leadership",
     status: "Vision",
     items: [
-      "VIAN launchpad rollout",
-      "Mobile wallet and dApp experience",
-      "Cross-chain bridges",
-      "DAO-oriented governance transition",
+      "Top-tier multi-sector brand positioning",
+      "Large-scale infrastructure collaborations",
+      "Global investor and client ecosystem",
+      "Long-term diversified value platform",
     ],
   },
 ];
@@ -71,9 +71,9 @@ const Roadmap = () => {
       <section className="container py-16 md:py-24">
         <Reveal>
           <SectionHeading
-            eyebrow="Roadmap"
-            title="A roadmap that feels like forward motion"
-            subtitle="Instead of identical roadmap cards, the new layout emphasizes sequence, readiness, and execution momentum so the project feels more active and credible."
+            eyebrow="Growth plan"
+            title="A roadmap designed for global and diversified expansion"
+            subtitle="Instead of a single-industry narrative, this roadmap highlights how VIAN scales construction and real estate while expanding into broader enterprise opportunities."
           />
         </Reveal>
 
